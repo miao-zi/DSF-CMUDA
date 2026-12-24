@@ -1,0 +1,5 @@
+{
+  "reportMissingTypeArgument": "none",
+  "reportUnknownMemberType": "none",
+  "reportPrivateImportUsage": "none"
+}
